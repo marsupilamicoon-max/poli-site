@@ -8,6 +8,6 @@ Effective date: [EFFECTIVE_DATE] · Publisher: Harun Erkan Altınyüzük (develo
 4. Rights in the app and materials remain with the relevant rights holders, subject to applicable licences and legal exceptions. Do not redistribute protected third-party content without permission.
 5. Some audio, downloads and device speech features may require internet access or compatible system services. External recordings may become unavailable. Report inaccurate material through support.
 6. Progress is stored locally; clearing app data, device loss or system failure may affect records. Use the optional export feature if desired; the app explains the restoration scope.
-7. This version is free; it contains no ads, in-app purchases or subscriptions. If this changes, these terms will be updated in advance. [VERIFIED AGE GROUP AND PARENT/GUARDIAN TERMS]
+7. This version is free; it contains no ads, in-app purchases or subscriptions. If this changes, these terms will be updated in advance. Poli is suitable for users of all ages. Young children should use the app with the knowledge and supervision of a parent or guardian.
 8. Mandatory consumer rights and statutory protections remain unaffected. The app may be updated, and material changes will be communicated as appropriate. Privacy notice: https://marsupilamicoon-max.github.io/poli-site/privacy.html.
 9. Support and rights notices: https://marsupilamicoon-max.github.io/poli-site/. [APPLICABLE LAW AND DISPUTE INFORMATION: publisher to complete after legal review.]

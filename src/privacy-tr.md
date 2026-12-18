@@ -26,7 +26,11 @@ Yardım ekranındaki “E-postayla gönder” düğmesi, telefonundaki e-posta u
 Yerel öğrenme kayıtları sen kaldırana veya uygulama verileri silinene kadar tutulabilir. Bazı geçici kayıtlar ve önceki ilerleme kopyaları kurtarma amacıyla bulunabilir. Ayarlar > Gizlilik merkezi > Android veri silme ayarları, cihazın uygulama depolama ekranına yönlendirir. Verileri temizleme işlemi yerel kayıtları ve indirmeleri kaldırabilir. Harici yedekleri, sistem/bulut yedeklerini, üçüncü taraf ve destek kayıtlarını ayrıca yönetmen gerekebilir. Silmeden önce saklamak istediğin verileri yedekle. Uygulama hesabı olmadığı için ayrı bir Poli hesap silme işlemi yoktur. Güvenlik önlemleri riski azaltır ancak mutlak güvenlik garantisi vermez.
 
 ## 6. Çocuklar ve yaş grupları
-[DOĞRULANMIŞ HEDEF KİTLE VE ÇOCUK VERİSİ UYGULAMASI: gerçek hedef yaş, ebeveyn/vasinin hakları, varsa gerekli rıza süreçleri ve Families uyumunu inceleyerek tamamla.]
+Poli çocuklar dahil her yaştan kullanıcıya uygun bir eğitim uygulamasıdır. Hesap oluşturma, ad, e-posta, konum veya fotoğraf isteme yoktur; reklam, analitik, sohbet, kullanıcılar arası paylaşım ve uygulama içi satın alma bulunmaz. Öğrenme kayıtları yalnızca cihazda kalır ve yayıncıya gönderilmez.
+
+Yayıncı çocuklardan bilerek kişisel veri toplamaz. Yayıncıya ulaşan tek bilgi, kullanıcının kendi isteğiyle gönderdiği destek e-postasıdır. Küçük çocukların destek e-postasını ebeveyn veya vasilerinin yardımıyla göndermesini öneririz. Bir çocuğun bize e-posta gönderdiğini düşünen ebeveyn veya vasi poliapptr@gmail.com adresine yazarak bu yazışmanın silinmesini isteyebilir; talep doğrulandıktan sonra yazışma silinir.
+
+Uygulamadaki bazı bağlantılar (radyo kaynak sayfaları, Instagram, e-posta) uygulamanın dışına, tarayıcıya veya e-posta uygulamasına çıkar. Küçük çocukların bu bağlantıları ebeveyn veya vasilerinin gözetiminde kullanmasını öneririz.
 
 ## 7. Haklar ve iletişim
 Geçerli veri koruma mevzuatının tanıdığı ölçüde verilerine erişme, düzeltme, silme, işlenmesine itiraz etme veya kısıtlama ve şikâyet haklarına sahip olabilirsin. Yerel kayıtlarını cihaz üzerinden yönetebilirsin. Yayıncının işlediği veriler için poliapptr@gmail.com adresine başvurabilirsin. [YETKİLİ MERCİ, HUKUKİ DAYANAKLAR VE SINIR ÖTESİ AKTARIM AÇIKLAMASI]

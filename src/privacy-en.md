@@ -26,7 +26,11 @@ The help screen’s “Send by e-mail” button opens your mail app with a draft
 Local learning records may remain until you delete them or remove app data. Temporary and prior progress records may be retained for recovery. Settings > Privacy center > Android data deletion settings opens the device's app storage controls. Clearing storage may remove local records and downloads. External exports, OS/cloud backups, third-party and support records may need separate management. Back up anything you wish to keep. Since no Poli account is created, no separate account-deletion procedure applies. Security measures reduce risk but do not guarantee absolute security.
 
 ## 6. Children and age groups
-[VERIFIED TARGET AUDIENCE AND CHILD PRIVACY PRACTICES: complete after evaluating actual age groups, parental rights, applicable consent and Families requirements.]
+Poli is an educational app suitable for users of all ages, including children. It does not ask for an account, name, e-mail, location or photos, and it has no advertising, analytics, chat, sharing between users or in-app purchases. Learning records stay on the device and are not sent to the publisher.
+
+The publisher does not knowingly collect personal data from children. The only information that reaches the publisher is a support e-mail the user chooses to send. We recommend that young children send support e-mails with the help of a parent or guardian. A parent or guardian who believes a child has e-mailed us can write to poliapptr@gmail.com to ask for that correspondence to be deleted; it will be deleted once the request is verified.
+
+Some links in the app (radio source pages, Instagram, e-mail) leave the app and open the browser or mail app. We recommend that young children use these links under the supervision of a parent or guardian.
 
 ## 7. Rights and contact
 Depending on applicable data protection law, you may have rights to access, correct, delete, restrict or object to processing and complain to a regulator. Manage local records on your device. For information processed by the publisher, contact poliapptr@gmail.com. [APPLICABLE AUTHORITY, LEGAL BASES AND INTERNATIONAL TRANSFERS]
