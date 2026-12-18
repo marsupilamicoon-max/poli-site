@@ -30,7 +30,7 @@ Poli çocuklar dahil her yaştan kullanıcıya uygun bir eğitim uygulamasıdır
 
 Yayıncı çocuklardan bilerek kişisel veri toplamaz. Yayıncıya ulaşan tek bilgi, kullanıcının kendi isteğiyle gönderdiği destek e-postasıdır. Küçük çocukların destek e-postasını ebeveyn veya vasilerinin yardımıyla göndermesini öneririz. Bir çocuğun bize e-posta gönderdiğini düşünen ebeveyn veya vasi poliapptr@gmail.com adresine yazarak bu yazışmanın silinmesini isteyebilir; talep doğrulandıktan sonra yazışma silinir.
 
-Uygulamadaki bazı bağlantılar (radyo kaynak sayfaları, Instagram, e-posta) uygulamanın dışına, tarayıcıya veya e-posta uygulamasına çıkar. Küçük çocukların bu bağlantıları ebeveyn veya vasilerinin gözetiminde kullanmasını öneririz.
+Uygulamadaki bazı bağlantılar (radyo kaynak sayfaları, Instagram, e-posta) uygulamanın dışına, tarayıcıya veya e-posta uygulamasına çıkar. Bu bağlantılar açılmadan önce bir yetişkinin çözmesi gereken bir ebeveyn kontrolü sorusu gösterilir. Küçük çocukların bu bağlantıları ebeveyn veya vasilerinin gözetiminde kullanmasını öneririz.
 
 ## 7. Haklar ve iletişim
 Geçerli veri koruma mevzuatının tanıdığı ölçüde verilerine erişme, düzeltme, silme, işlenmesine itiraz etme veya kısıtlama ve şikâyet haklarına sahip olabilirsin. Yerel kayıtlarını cihaz üzerinden yönetebilirsin. Yayıncının işlediği veriler için poliapptr@gmail.com adresine başvurabilirsin. [YETKİLİ MERCİ, HUKUKİ DAYANAKLAR VE SINIR ÖTESİ AKTARIM AÇIKLAMASI]

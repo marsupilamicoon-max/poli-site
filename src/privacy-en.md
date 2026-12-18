@@ -30,7 +30,7 @@ Poli is an educational app suitable for users of all ages, including children. I
 
 The publisher does not knowingly collect personal data from children. The only information that reaches the publisher is a support e-mail the user chooses to send. We recommend that young children send support e-mails with the help of a parent or guardian. A parent or guardian who believes a child has e-mailed us can write to poliapptr@gmail.com to ask for that correspondence to be deleted; it will be deleted once the request is verified.
 
-Some links in the app (radio source pages, Instagram, e-mail) leave the app and open the browser or mail app. We recommend that young children use these links under the supervision of a parent or guardian.
+Some links in the app (radio source pages, Instagram, e-mail) leave the app and open the browser or mail app. Before they open, a parental gate asks a question for a grown-up to solve. We recommend that young children use these links under the supervision of a parent or guardian.
 
 ## 7. Rights and contact
 Depending on applicable data protection law, you may have rights to access, correct, delete, restrict or object to processing and complain to a regulator. Manage local records on your device. For information processed by the publisher, contact poliapptr@gmail.com. [APPLICABLE AUTHORITY, LEGAL BASES AND INTERNATIONAL TRANSFERS]
