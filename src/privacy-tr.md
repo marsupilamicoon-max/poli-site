@@ -1,5 +1,4 @@
 # Poli Gizlilik Politikası
-<!-- TASLAK: Tüm yer tutucuları gerçek bilgilerle doldur ve yayın öncesi incelet. -->
 Yürürlük tarihi: [YURURLUK_TARIHI]  
 Yayıncı (mağaza geliştirici hesabı): Harun Erkan Altınyüzük  
 Ortak veri sorumluları (eşit yetkili): Harun Erkan Altınyüzük, Kerim Toklu, Furkan Toklu  
@@ -7,33 +6,37 @@ Gizlilik iletişimi: poliapptr@gmail.com
 Destek: poliapptr@gmail.com — https://marsupilamicoon-max.github.io/poli-site/
 
 ## 1. Kapsam
-Bu bildirim Android için Poli (com.polikelime.poli) uygulamasına ilişkindir. Poli dil öğrenme, kelime tekrarı, gramer, okuma, dinleme ve anatomi eğitimi sunar. Mevcut sürümde bir Poli hesabı oluşturman gerekmez.
+Bu bildirim Android ve iOS (iPhone ve iPad) için Poli (com.polikelime.poli) uygulamasına ilişkindir. Poli dil öğrenme, kelime tekrarı, gramer, okuma, dinleme ve anatomi eğitimi sunar. Mevcut sürümde bir Poli hesabı oluşturman gerekmez.
 
 ## 2. Cihazda saklanan bilgiler
-Kelime ilerlemesi, tekrar tarihleri, favoriler, sınav ve ders sonuçları, çalışma süreleri, seri, notlar, dil ve görünüm tercihleri, widget, hatırlatıcı ve radyo ayarları cihazda tutulur. Radyo indirmeleri ve yerel kurtarma kopyaları da cihazda saklanabilir. Bu kayıtlar öğrenme deneyimini sürdürmek, ayarları uygulamak ve veri kaybı riskini azaltmak içindir. Mevcut kaynak kodunda bu öğrenme kayıtlarını bir Poli hesabına eşitleyen sunucu özelliği bulunmamaktadır.
+Kelime ilerlemesi, tekrar tarihleri, favoriler, sınav ve ders sonuçları, çalışma süreleri, seri, notlar, dil ve görünüm tercihleri, widget, hatırlatıcı ve radyo ayarları cihazda tutulur. Yerel kurtarma kopyaları da cihazda saklanabilir. Bu kayıtlar öğrenme deneyimini sürdürmek, ayarları uygulamak ve veri kaybı riskini azaltmak içindir. Mevcut kaynak kodunda bu öğrenme kayıtlarını bir Poli hesabına eşitleyen sunucu özelliği bulunmamaktadır.
 
 ## 3. İnternet ve üçüncü taraf hizmetleri
-Radyo kaydını oynatmayı veya indirmeyi seçtiğinde uygulama harici medya sunucularına bağlanır. Sunucu, IP adresi, istek zamanı, istenen medya, ağ ve istemci bilgileri gibi bağlantı verilerini alabilir. Mevcut katalogda VOA Learning English kaynakları bulunur. Kaynak bağlantıları bölümde gösterilir. Poli, kelime ve test geçmişini bu ses sunucularına göndermek üzere tasarlanmamıştır. Cihazın metin okuma hizmeti, seçilen ses ve sağlayıcıya bağlı olarak metin ve bağlantı bilgilerini işlemek için internete erişebilir. Harici web bağlantıları tarayıcıda açıldığında ilgili sitenin koşulları geçerlidir.
+Poli internete bağlanmaz. Radyo sesleri dahil tüm içerik uygulamanın içinde gelir; uygulama hiçbir sunucuya veri göndermez ve sunucudan içerik çekmez.
 
-Kaynak kodu incelemesiyle doğrulanan durum: Poli'de reklam, analitik, çökme raporlama, hesap veya ödeme SDK'sı yoktur. Radyo sesleri voa-audio.voanews.eu adresinden, yalnızca sen oynattığında veya indirdiğinde çekilir; kaynak sayfaları learningenglish.voanews.com adresindedir. Hugging Face, Tatoeba ve Creative Commons bağlantıları yalnızca kaynak ve lisans bilgisidir; dokunursan tarayıcıda açılır. [SAKLAMA SÜRELERİ, ÜLKELER VE SAĞLAYICI GİZLİLİK BAĞLANTILARI]
+Cihazının metin okuma hizmeti (Android'de seçili seslendirme motoru, iOS'ta sistem sesleri) seçilen sese bağlı olarak internete erişebilir; bu, Poli'nin değil telefonunun hizmetidir. Instagram, Hugging Face, Tatoeba ve Creative Commons bağlantıları yalnızca sen dokunursan tarayıcıda açılır; açıldığında ilgili sitenin koşulları geçerlidir.
+
+Kaynak kodu incelemesiyle doğrulanan durum: Poli'de reklam, analitik, çökme raporlama, hesap veya ödeme SDK'sı yoktur. Android sürümü internet izni istemez.
 
 ## 4. Yedekleme ve destek
-İsteğinle dışa aktarılan JSON yedekleri şifrelenmez. Seçtiğin dosya sağlayıcısı bunları cihazda veya kendi bulut hizmetinde saklayabilir. Yedekleri güvenli bir yerde tut ve başkalarıyla paylaşmadan önce kontrol et. Mevcut geri yükleme özelliği kelime ilerlemesi ve favorilerle sınırlıdır. Android'in kendi yedekleme ve cihaz aktarım davranışları sistem ayarları ve uygulamanın nihai yapılandırmasına bağlıdır.
+İsteğinle dışa aktarılan JSON yedekleri şifrelenmez. Seçtiğin dosya sağlayıcısı bunları cihazda veya kendi bulut hizmetinde saklayabilir. Yedekleri güvenli bir yerde tut ve başkalarıyla paylaşmadan önce kontrol et. Mevcut geri yükleme özelliği kelime ilerlemesi ve favorilerle sınırlıdır. Android ve iOS'un kendi yedekleme ve cihaz aktarım davranışları (ör. Google yedeklemesi, iCloud yedeği) cihazının ayarlarına bağlıdır. iOS'ta yedeği iCloud Drive'a kaydetmeyi seçersen dosya Apple'ın bulut hizmetine yüklenir.
 
-Yardım ekranındaki “E-postayla gönder” düğmesi, telefonundaki e-posta uygulamasını yazdığın açıklama, kategori ve uygulama sürümüyle doldurulmuş bir taslakla açar; mesajı sen gönderirsin. Gönderdiğinde e-posta adresin ve mesajın poliapptr@gmail.com adresine Gmail üzerinden ulaşır ve Google tarafından saklanır. Uygulama mesajı kendisi göndermez; “Raporu kopyala” yalnızca panoya kopyalar. Destek kanalından yayıncıya gönderdiğin bilgi ve iletişim adresi sorununu yanıtlamak ve çözmek için işlenebilir. Parola, kimlik belgesi veya hassas bilgi gönderme. [DESTEK VERİSİ SAKLAMA SÜRESİ VE HUKUKİ DAYANAK]
+Yardım ekranındaki “E-postayla gönder” düğmesi, telefonundaki e-posta uygulamasını yazdığın açıklama, kategori ve uygulama sürümüyle doldurulmuş bir taslakla açar; mesajı sen gönderirsin. Gönderdiğinde e-posta adresin ve mesajın poliapptr@gmail.com adresine Gmail üzerinden ulaşır ve Google tarafından saklanır; Google'ın sunucuları Türkiye dışında bulunabilir. Uygulama mesajı kendisi göndermez; “Raporu kopyala” yalnızca panoya kopyalar. Destek kanalından yayıncıya gönderdiğin bilgi ve iletişim adresi sorununu yanıtlamak ve çözmek için işlenebilir. Parola, kimlik belgesi veya hassas bilgi gönderme.
 
 ## 5. Saklama, güvenlik ve silme
-Yerel öğrenme kayıtları sen kaldırana veya uygulama verileri silinene kadar tutulabilir. Bazı geçici kayıtlar ve önceki ilerleme kopyaları kurtarma amacıyla bulunabilir. Ayarlar > Gizlilik merkezi > Android veri silme ayarları, cihazın uygulama depolama ekranına yönlendirir. Verileri temizleme işlemi yerel kayıtları ve indirmeleri kaldırabilir. Harici yedekleri, sistem/bulut yedeklerini, üçüncü taraf ve destek kayıtlarını ayrıca yönetmen gerekebilir. Silmeden önce saklamak istediğin verileri yedekle. Uygulama hesabı olmadığı için ayrı bir Poli hesap silme işlemi yoktur. Güvenlik önlemleri riski azaltır ancak mutlak güvenlik garantisi vermez.
+Yerel öğrenme kayıtları sen kaldırana veya uygulama verileri silinene kadar tutulabilir. Bazı geçici kayıtlar ve önceki ilerleme kopyaları kurtarma amacıyla bulunabilir. Android'de Ayarlar > Gizlilik merkezi > Android veri silme ayarları, cihazın uygulama depolama ekranına yönlendirir; verileri temizlemek yerel kayıtları kaldırır. iOS'ta uygulamayı silmek yerel kayıtlarını kaldırır. Harici yedekleri, sistem/bulut yedeklerini, üçüncü taraf ve destek kayıtlarını ayrıca yönetmen gerekebilir. Silmeden önce saklamak istediğin verileri yedekle. Uygulama hesabı olmadığı için ayrı bir Poli hesap silme işlemi yoktur. Güvenlik önlemleri riski azaltır ancak mutlak güvenlik garantisi vermez.
 
 ## 6. Çocuklar ve yaş grupları
 Poli çocuklar dahil her yaştan kullanıcıya uygun bir eğitim uygulamasıdır. Hesap oluşturma, ad, e-posta, konum veya fotoğraf isteme yoktur; reklam, analitik, sohbet, kullanıcılar arası paylaşım ve uygulama içi satın alma bulunmaz. Öğrenme kayıtları yalnızca cihazda kalır ve yayıncıya gönderilmez.
 
 Yayıncı çocuklardan bilerek kişisel veri toplamaz. Yayıncıya ulaşan tek bilgi, kullanıcının kendi isteğiyle gönderdiği destek e-postasıdır. Küçük çocukların destek e-postasını ebeveyn veya vasilerinin yardımıyla göndermesini öneririz. Bir çocuğun bize e-posta gönderdiğini düşünen ebeveyn veya vasi poliapptr@gmail.com adresine yazarak bu yazışmanın silinmesini isteyebilir; talep doğrulandıktan sonra yazışma silinir.
 
-Uygulamadaki bazı bağlantılar (radyo kaynak sayfaları, Instagram, e-posta) uygulamanın dışına, tarayıcıya veya e-posta uygulamasına çıkar. Bu bağlantılar açılmadan önce bir yetişkinin çözmesi gereken bir ebeveyn kontrolü sorusu gösterilir. Küçük çocukların bu bağlantıları ebeveyn veya vasilerinin gözetiminde kullanmasını öneririz.
+Uygulamadaki bazı bağlantılar (lisans sayfaları, Instagram, e-posta) uygulamanın dışına, tarayıcıya veya e-posta uygulamasına çıkar. Bu bağlantılar açılmadan önce bir yetişkinin çözmesi gereken bir ebeveyn kontrolü sorusu gösterilir. Küçük çocukların bu bağlantıları ebeveyn veya vasilerinin gözetiminde kullanmasını öneririz.
 
 ## 7. Haklar ve iletişim
-Geçerli veri koruma mevzuatının tanıdığı ölçüde verilerine erişme, düzeltme, silme, işlenmesine itiraz etme veya kısıtlama ve şikâyet haklarına sahip olabilirsin. Yerel kayıtlarını cihaz üzerinden yönetebilirsin. Yayıncının işlediği veriler için poliapptr@gmail.com adresine başvurabilirsin. [YETKİLİ MERCİ, HUKUKİ DAYANAKLAR VE SINIR ÖTESİ AKTARIM AÇIKLAMASI]
+6698 sayılı Kişisel Verilerin Korunması Kanunu'nun 11. maddesi uyarınca; kişisel verilerinin işlenip işlenmediğini öğrenme, işlenmişse bilgi talep etme, işlenme amacını ve amacına uygun kullanılıp kullanılmadığını öğrenme, aktarıldığı üçüncü kişileri bilme, eksik veya yanlış işlenmişse düzeltilmesini, silinmesini veya yok edilmesini isteme, bu işlemlerin aktarıldığı üçüncü kişilere bildirilmesini isteme, münhasıran otomatik sistemlerle analiz edilmesi sonucu aleyhine bir sonuç çıkmasına itiraz etme ve kanuna aykırı işleme nedeniyle zarara uğrarsan zararın giderilmesini talep etme haklarına sahipsin.
+
+Cihazdaki kayıtlarını uygulama ve cihaz ayarlarından kendin yönetebilirsin. Yayıncıya ulaşan destek yazışmalarıyla ilgili başvurularını poliapptr@gmail.com adresine iletebilirsin.
 
 ## 8. Değişiklikler
 Uygulamanın veri işleme biçimi değişirse bu politika güncellenir. Gerekli olduğunda ek bildirim veya onay alınır.
