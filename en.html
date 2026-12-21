@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Poli – Explore the world through words</title>
+<meta name="description" content="Learn five languages at your own pace with flashcards, audio stories and spaced repetition.">
+<link rel="icon" href="poli.webp">
+<link rel="alternate" hreflang="tr" href="index.html">
+<link rel="alternate" hreflang="en" href="en.html">
+<link rel="stylesheet" href="poli.css">
+<script src="poli.js" defer></script>
+</head>
+<body>
+<div class="sky">
+
+<header class="top wrap">
+  <a class="logo" href="en.html"><img src="poli.webp" width="50" height="50" alt="">Poli</a>
+  <nav id="nav" aria-label="Main menu"><a href="#features">Features</a><a href="#languages">Languages</a><a href="#faq">FAQ</a><a href="#support">Support</a></nav>
+  <div class="controls">
+    <a class="language" lang="tr" hreflang="tr" href="index.html"><svg class="i globe" aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.3" ry="9.5"/><path d="M3 12h18"/></svg>Türkçe</a>
+    <button class="theme" aria-label="Dark mode"><svg class="i moon" aria-hidden="true" viewBox="0 0 24 24"><path d="M21 13A9.2 9.2 0 1 1 11 3a7.2 7.2 0 0 0 10 10Z"/></svg><svg class="i sun" aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg></button>
+    <button class="hamburger" aria-label="Menu" aria-expanded="false" aria-controls="nav"><svg class="i menu" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></svg><svg class="i close" aria-hidden="true" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></svg></button>
+  </div>
+</header>
+<main>
+  <section class="hero wrap">
+    <div class="copy">
+      <h1>Explore the<br>world through<br><em>words.</em></h1>
+      <p>Learn five languages at your own pace with flashcards, audio stories and spaced repetition.</p>
+      <div class="actions">
+        <button class="primary" id="try"><svg class="i cards" aria-hidden="true" viewBox="0 0 24 24"><rect x="8" y="5" width="13" height="16" rx="2.5" transform="rotate(10 14.5 13)"/><path d="M5 18 2 5q-.4-2 2-2.4L12 1"/></svg>Try a flashcard</button>
+        <a class="secondary" href="#features"><svg class="i phone" aria-hidden="true" viewBox="0 0 24 24"><rect x="5.5" y="2" width="13" height="20" rx="3"/><path d="M11 18.5h2"/></svg>Explore the app</a>
+      </div>
+      <div class="benefits"><svg class="i offline" aria-hidden="true" viewBox="0 0 24 24"><path d="M2 2l20 20M2 8q1.5-1.5 3.3-2M9 4.6Q16 3 22 8M5 12q2-2 5-2.4m4 0q3 .4 5 2.4M8.5 16q3.5-3 7 0M12 20h.01"/></svg>Works offline<span></span><svg class="i shield" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 2 4 5v6q0 7 8 11 8-4 8-11V5z"/><path d="m8 11 3 3 5-5"/></svg>No account needed</div>
+    </div>
+    <div class="scene" aria-hidden="true">
+      <div class="halo"></div>
+      <svg class="trail" viewBox="0 0 600 530" fill="none">
+        <path d="M-8 371C-50 281 107 283 70 343C37 390 -27 270 203 221S571 175 535 113Q514 85 481 107Q442 141 490 143Q547 148 562 70" stroke="currentColor" stroke-width="2.6" stroke-dasharray="7 10" stroke-linecap="round"/>
+        <g transform="translate(508 22) rotate(-11 40 35)"><path fill="#ffb933" d="M0 15 87 0 52 67 33 40Z"/><path fill="#ed8532" d="M33 40 87 0 42 48 31 60Z"/><path fill="#cc5e25" d="m31 60 11-12 5 6Z"/><path fill="#ffd064" d="M0 15 87 0 33 40Z"/></g>
+      </svg>
+      <img class="bird" src="journey.webp" width="1254" height="1254" alt="" fetchpriority="high">
+      <span class="hello" lang="en">Hello!</span><span class="hola" lang="es">¡Hola!</span>
+    </div>
+  </section>
+  <section class="languages" id="languages" aria-label="Choose a language to try a card">
+    <div class="wrap"><button data-lang="en"><svg class="flag" aria-hidden="true" viewBox="0 0 60 40"><rect width="60" height="40" fill="#183b88"/><path d="M0 0 60 40M0 40 60 0" stroke="white" stroke-width="8"/><path d="M0 0 60 40M0 40 60 0" stroke="#d82136" stroke-width="3"/><path d="M30 0v40M0 20h60" stroke="white" stroke-width="13"/><path d="M30 0v40M0 20h60" stroke="#d82136" stroke-width="8"/></svg>English</button><button data-lang="es"><svg class="flag" aria-hidden="true" viewBox="0 0 60 40"><path fill="#c81f30" d="M0 0h60v40H0z"/><path fill="#ffcb26" d="M0 10h60v20H0z"/><path fill="#bc2228" stroke="#d89020" stroke-width="2" d="M12 17h8v7q-4 5-8 0z"/><path stroke="#a41c29" stroke-width="2" d="M13 14h6"/></svg>Spanish</button><button data-lang="de"><svg class="flag" aria-hidden="true" viewBox="0 0 60 40"><path d="M0 0h60v40H0z"/><path fill="#e22026" d="M0 13h60v14H0z"/><path fill="#ffcf15" d="M0 27h60v13H0z"/></svg>German</button><button data-lang="ru"><svg class="flag" aria-hidden="true" viewBox="0 0 60 40"><path fill="white" d="M0 0h60v40H0z"/><path fill="#1746a2" d="M0 13h60v14H0z"/><path fill="#e52c37" d="M0 27h60v13H0z"/></svg>Russian</button><button data-lang="tr"><svg class="flag" aria-hidden="true" viewBox="0 0 60 40"><path fill="#e90021" d="M0 0h60v40H0z"/><circle cx="22" cy="20" r="11" fill="white"/><circle cx="25" cy="20" r="9" fill="#e90021"/><path fill="white" d="m31 20 11-4-7 10V14l7 10z"/></svg>Turkish</button></div>
+  </section>
+  <section class="features wrap" id="features">
+    <div class="feature-copy">
+      <h2>How do you learn with Poli?</h2>
+      <p>Study words on Android and iOS, then hear them again in stories.</p>
+      <button data-screen="radio" aria-pressed="true">Poli Radio</button>
+      <button data-screen="reading" aria-pressed="false">Read along</button>
+      <p id="radio">Choose a story or podcast for your level. When you take a break, pick up where you left off.</p>
+      <p id="reading" hidden>Compare a sentence with its translation. Tap a word to check its meaning, then get back to the story.</p>
+    </div>
+    <div class="phone-frame">
+      <img data-image="radio" loading="lazy" src="radio.webp" width="706" height="1410" alt="Poli Radio story list in Turkish">
+      <img data-image="reading" hidden loading="lazy" src="reading.webp" width="706" height="1410" alt="An English story with Turkish translations">
+    </div>
+  </section>
+  <section class="qa wrap" id="faq">
+    <h2>Frequently asked questions</h2>
+    <div><details><summary>Can I use Poli offline?</summary><p>Yes. Cards, stories and recordings come with the app. Depending on the voice you choose, your phone’s text-to-speech service may need an internet connection.</p></details><details><summary>What level can I start at?</summary><p>Word books range from A1 to C2. Start with A1 for a new language or go straight to the level that suits you.</p></details><details><summary>Do I need an account or a subscription?</summary><p>This version of Poli is free. You can study without an account, ads or in-app purchases.</p></details><details><summary>How do I transfer my progress to a new phone?</summary><p>Progress stays on your device. Export a JSON backup in Settings before switching phones. On the new device, select the file and review the records to restore. Keep the file secure because it is unencrypted.</p></details></div>
+  </section>
+  <section class="contact" id="support">
+    <h2>Poli support</h2>
+    <p>In Settings, open Help and feedback and choose “Send by e-mail”, or contact us directly.</p>
+    <a href="mailto:poliapptr@gmail.com">poliapptr@gmail.com</a>
+    <p>Please leave out passwords, identity documents and sensitive details.</p>
+    <small>Developers · Harun Erkan Altınyüzük, Kerim Toklu, Furkan Toklu</small>
+  </section>
+</main>
+</div>
+
+<footer class="wrap">
+  <b>© Poli</b>
+  <a href="privacy.html">Privacy Policy</a>
+  <a href="terms.html">Terms of Use</a>
+  <a href="https://www.instagram.com/poliapp.tr/">Instagram @poliapp.tr</a>
+</footer>
+<dialog aria-labelledby="practice">
+  <div class="dialog-top"><h2 id="practice">Flashcards</h2>
+    <form method="dialog"><button aria-label="Close"><svg class="i close" aria-hidden="true" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></svg></button></form>
+  </div>
+  <select id="deck" aria-label="Study language"></select>
+  <section aria-live="polite">
+    <p id="progress"></p><strong id="word"></strong><p id="example"></p>
+    <div id="answer" hidden><b></b><p></p></div>
+  </section>
+  <button class="primary" id="flip">Show meaning</button>
+</dialog>
+</body>
+</html>
