@@ -1,43 +1,58 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="tr">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Poli Gizlilik Politikası</title>
 <link rel="icon" href="poli.webp">
+<link rel="alternate" hreflang="en" href="privacy.html">
+<link rel="stylesheet" href="poli.css">
 <link rel="stylesheet" href="style.css">
+<script src="poli.js" defer></script>
 </head>
 <body>
-<header>
-  <a class="brand" href="index.html"><img src="poli.webp" alt="" width="40" height="40">Poli</a>
-  <nav><a href="index.html">Destek</a><a href="gizlilik.html" aria-current="page">Gizlilik</a><a href="kosullar.html">Koşullar</a><a class="lang" href="privacy.html" hreflang="en">English</a></nav>
+
+<header class="top wrap">
+  <a class="logo" href="index.html"><img src="poli.webp" width="50" height="50" alt="">Poli</a>
+  <nav id="nav" aria-label="Ana menü"><a href="index.html#ozellikler">Özellikler</a><a href="index.html#diller">Diller</a><a href="index.html#sss">Sık sorulanlar</a><a href="index.html#destek">Destek</a></nav>
+  <div class="controls">
+    <a class="language" lang="en" hreflang="en" href="privacy.html"><svg class="i globe" aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.3" ry="9.5"/><path d="M3 12h18"/></svg>English</a>
+    <button class="theme" aria-label="Koyu tema"><svg class="i moon" aria-hidden="true" viewBox="0 0 24 24"><path d="M21 13A9.2 9.2 0 1 1 11 3a7.2 7.2 0 0 0 10 10Z"/></svg><svg class="i sun" aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg></button>
+    <button class="hamburger" aria-label="Menü" aria-expanded="false" aria-controls="nav"><svg class="i menu" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></svg><svg class="i close" aria-hidden="true" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></svg></button>
+  </div>
 </header>
-<main>
+<main class="document wrap">
 <h1>Poli Gizlilik Politikası</h1>
-<p>Son güncelleme: 20 Aralık 2026<br>Yayıncı (mağaza geliştirici hesabı): Harun Erkan Altınyüzük<br>Ortak veri sorumluları (eşit yetkili): Harun Erkan Altınyüzük, Kerim Toklu, Furkan Toklu<br>Geliştirici konumu: Adana, Türkiye<br>Gizlilik iletişimi: <a href="mailto:poliapptr@gmail.com">poliapptr@gmail.com</a><br>Destek: <a href="mailto:poliapptr@gmail.com">poliapptr@gmail.com</a> — <a href="https://marsupilamicoon-max.github.io/poli-site/">https://marsupilamicoon-max.github.io/poli-site/</a></p>
+<p>Son güncelleme: 21 Aralık 2026<br>Yayıncı (mağaza geliştirici hesabı): Harun Erkan Altınyüzük<br>Ortak veri sorumluları (eşit yetkili): Harun Erkan Altınyüzük, Kerim Toklu, Furkan Toklu<br>Geliştirici konumu: Adana, Türkiye<br>Gizlilik iletişimi: <a href="mailto:poliapptr@gmail.com">poliapptr@gmail.com</a><br>Destek: <a href="mailto:poliapptr@gmail.com">poliapptr@gmail.com</a> — <a href="index.html#destek">Poli destek</a></p>
 <h2>1. Kapsam</h2>
 <p>Bu bildirim Android ve iOS (iPhone ve iPad) için Poli (com.polikelime.poli) uygulamasına ilişkindir. Poli dil öğrenme, kelime tekrarı, gramer, okuma, dinleme ve anatomi eğitimi sunar. Mevcut sürümde bir Poli hesabı oluşturman gerekmez.</p>
 <h2>2. Cihazda saklanan bilgiler</h2>
 <p>Kelime ilerlemesi, tekrar tarihleri, favoriler, sınav ve ders sonuçları, çalışma süreleri, seri, notlar, dil ve görünüm tercihleri, widget, hatırlatıcı ve radyo ayarları cihazda tutulur. Yerel kurtarma kopyaları da cihazda saklanabilir. Bu kayıtlar öğrenme deneyimini sürdürmek, ayarları uygulamak ve veri kaybı riskini azaltmak içindir. Mevcut kaynak kodunda bu öğrenme kayıtlarını bir Poli hesabına eşitleyen sunucu özelliği bulunmamaktadır.</p>
 <h2>3. İnternet ve üçüncü taraf hizmetleri</h2>
 <p>Poli internete bağlanmaz. Radyo sesleri dahil tüm içerik uygulamanın içinde gelir; uygulama hiçbir sunucuya veri göndermez ve sunucudan içerik çekmez.</p>
-<p>Cihazının metin okuma hizmeti (Android'de seçili seslendirme motoru, iOS'ta sistem sesleri) seçilen sese bağlı olarak internete erişebilir; bu, Poli'nin değil telefonunun hizmetidir. Instagram, Hugging Face, Tatoeba ve Creative Commons bağlantıları yalnızca sen dokunursan tarayıcıda açılır; açıldığında ilgili sitenin koşulları geçerlidir.</p>
-<p>Kaynak kodu incelemesiyle doğrulanan durum: Poli'de reklam, analitik, çökme raporlama, hesap veya ödeme SDK'sı yoktur. Android sürümü internet izni istemez.</p>
+<p>Cihazının metin okuma hizmeti (Android&#x27;de seçili seslendirme motoru, iOS&#x27;ta sistem sesleri) seçilen sese bağlı olarak internete erişebilir; bu, Poli&#x27;nin değil telefonunun hizmetidir. Instagram, Hugging Face, Tatoeba ve Creative Commons bağlantıları yalnızca sen dokunursan tarayıcıda açılır; açıldığında ilgili sitenin koşulları geçerlidir.</p>
+<p>Kaynak kodu incelemesiyle doğrulanan durum: Poli&#x27;de reklam, analitik, çökme raporlama, hesap veya ödeme SDK&#x27;sı yoktur. Android sürümü internet izni istemez.</p>
 <h2>4. Yedekleme ve destek</h2>
-<p>İsteğinle dışa aktarılan JSON yedekleri şifrelenmez. Seçtiğin dosya sağlayıcısı bunları cihazda veya kendi bulut hizmetinde saklayabilir. Yedekleri güvenli bir yerde tut ve başkalarıyla paylaşmadan önce kontrol et. Mevcut geri yükleme özelliği kelime ilerlemesi ve favorilerle sınırlıdır. Android ve iOS'un kendi yedekleme ve cihaz aktarım davranışları (ör. Google yedeklemesi, iCloud yedeği) cihazının ayarlarına bağlıdır. iOS'ta yedeği iCloud Drive'a kaydetmeyi seçersen dosya Apple'ın bulut hizmetine yüklenir.</p>
-<p>Yardım ekranındaki “E-postayla gönder” düğmesi, telefonundaki e-posta uygulamasını yazdığın açıklama, kategori ve uygulama sürümüyle doldurulmuş bir taslakla açar; mesajı sen gönderirsin. Gönderdiğinde e-posta adresin ve mesajın <a href="mailto:poliapptr@gmail.com">poliapptr@gmail.com</a> adresine Gmail üzerinden ulaşır ve Google tarafından saklanır; Google'ın sunucuları Türkiye dışında bulunabilir. Uygulama mesajı kendisi göndermez; “Raporu kopyala” yalnızca panoya kopyalar. Destek kanalından yayıncıya gönderdiğin bilgi ve iletişim adresi sorununu yanıtlamak ve çözmek için işlenebilir. Parola, kimlik belgesi veya hassas bilgi gönderme.</p>
+<p>İsteğinle dışa aktarılan JSON yedekleri şifrelenmez. Seçtiğin dosya sağlayıcısı bunları cihazda veya kendi bulut hizmetinde saklayabilir. Yedekleri güvenli bir yerde tut ve başkalarıyla paylaşmadan önce kontrol et. Yedekten kelime ilerlemesini, favorilerini, notlarını, özel destelerini, gramer ve çalışma kitabı ilerlemeni ve test sonuçlarını geri yükleyebilirsin. Poli Radyo’da kaldığın yer, dinleme süreleri, kaydettiğin bölümler, oynatma hızı, hedef ve seviye de aktarılır. Genel ayarlar ve günlük seri değişmez. Android ve iOS&#x27;un kendi yedekleme ve cihaz aktarım davranışları (ör. Google yedeklemesi, iCloud yedeği) cihazının ayarlarına bağlıdır. iOS&#x27;ta yedeği iCloud Drive&#x27;a kaydetmeyi seçersen dosya Apple&#x27;ın bulut hizmetine yüklenir.</p>
+<p>Yardım ekranındaki “E-postayla gönder” düğmesi, telefonundaki e-posta uygulamasını yazdığın açıklama, kategori ve uygulama sürümüyle doldurulmuş bir taslakla açar; mesajı sen gönderirsin. Gönderdiğinde e-posta adresin ve mesajın <a href="mailto:poliapptr@gmail.com">poliapptr@gmail.com</a> adresine Gmail üzerinden ulaşır ve Google tarafından saklanır; Google&#x27;ın sunucuları Türkiye dışında bulunabilir. Uygulama mesajı kendisi göndermez; “Raporu kopyala” yalnızca panoya kopyalar. Destek kanalından yayıncıya gönderdiğin bilgi ve iletişim adresi sorununu yanıtlamak ve çözmek için işlenebilir. Parola, kimlik belgesi veya hassas bilgi gönderme.</p>
 <h2>5. Saklama, güvenlik ve silme</h2>
-<p>Yerel öğrenme kayıtları sen kaldırana veya uygulama verileri silinene kadar tutulabilir. Bazı geçici kayıtlar ve önceki ilerleme kopyaları kurtarma amacıyla bulunabilir. Android'de Ayarlar &gt; Gizlilik merkezi &gt; Android veri silme ayarları, cihazın uygulama depolama ekranına yönlendirir; verileri temizlemek yerel kayıtları kaldırır. iOS'ta uygulamayı silmek yerel kayıtlarını kaldırır. Harici yedekleri, sistem/bulut yedeklerini, üçüncü taraf ve destek kayıtlarını ayrıca yönetmen gerekebilir. Silmeden önce saklamak istediğin verileri yedekle. Uygulama hesabı olmadığı için ayrı bir Poli hesap silme işlemi yoktur. Güvenlik önlemleri riski azaltır ancak mutlak güvenlik garantisi vermez.</p>
+<p>Yerel öğrenme kayıtları sen kaldırana veya uygulama verileri silinene kadar tutulabilir. Bazı geçici kayıtlar ve önceki ilerleme kopyaları kurtarma amacıyla bulunabilir. Android&#x27;de Ayarlar &gt; Gizlilik merkezi &gt; Android veri silme ayarları, cihazın uygulama depolama ekranına yönlendirir; verileri temizlemek yerel kayıtları kaldırır. iOS&#x27;ta uygulamayı silmek yerel kayıtlarını kaldırır. Harici yedekleri, sistem/bulut yedeklerini, üçüncü taraf ve destek kayıtlarını ayrıca yönetmen gerekebilir. Silmeden önce saklamak istediğin verileri yedekle. Uygulama hesabı olmadığı için ayrı bir Poli hesap silme işlemi yoktur. Güvenlik önlemleri riski azaltır ancak mutlak güvenlik garantisi vermez.</p>
 <h2>6. Çocuklar ve yaş grupları</h2>
 <p>Poli çocuklar dahil her yaştan kullanıcıya uygun bir eğitim uygulamasıdır. Hesap oluşturma, ad, e-posta, konum veya fotoğraf isteme yoktur; reklam, analitik, sohbet, kullanıcılar arası paylaşım ve uygulama içi satın alma bulunmaz. Öğrenme kayıtları yalnızca cihazda kalır ve yayıncıya gönderilmez.</p>
 <p>Yayıncı çocuklardan bilerek kişisel veri toplamaz. Yayıncıya ulaşan tek bilgi, kullanıcının kendi isteğiyle gönderdiği destek e-postasıdır. Küçük çocukların destek e-postasını ebeveyn veya vasilerinin yardımıyla göndermesini öneririz. Bir çocuğun bize e-posta gönderdiğini düşünen ebeveyn veya vasi <a href="mailto:poliapptr@gmail.com">poliapptr@gmail.com</a> adresine yazarak bu yazışmanın silinmesini isteyebilir; talep doğrulandıktan sonra yazışma silinir.</p>
 <p>Uygulamadaki bazı bağlantılar (lisans sayfaları, Instagram, e-posta) uygulamanın dışına, tarayıcıya veya e-posta uygulamasına çıkar. Bu bağlantılar açılmadan önce bir yetişkinin çözmesi gereken bir ebeveyn kontrolü sorusu gösterilir. Küçük çocukların bu bağlantıları ebeveyn veya vasilerinin gözetiminde kullanmasını öneririz.</p>
 <h2>7. Haklar ve iletişim</h2>
-<p>6698 sayılı Kişisel Verilerin Korunması Kanunu'nun 11. maddesi uyarınca; kişisel verilerinin işlenip işlenmediğini öğrenme, işlenmişse bilgi talep etme, işlenme amacını ve amacına uygun kullanılıp kullanılmadığını öğrenme, aktarıldığı üçüncü kişileri bilme, eksik veya yanlış işlenmişse düzeltilmesini, silinmesini veya yok edilmesini isteme, bu işlemlerin aktarıldığı üçüncü kişilere bildirilmesini isteme, münhasıran otomatik sistemlerle analiz edilmesi sonucu aleyhine bir sonuç çıkmasına itiraz etme ve kanuna aykırı işleme nedeniyle zarara uğrarsan zararın giderilmesini talep etme haklarına sahipsin.</p>
+<p>6698 sayılı Kişisel Verilerin Korunması Kanunu&#x27;nun 11. maddesi uyarınca; kişisel verilerinin işlenip işlenmediğini öğrenme, işlenmişse bilgi talep etme, işlenme amacını ve amacına uygun kullanılıp kullanılmadığını öğrenme, aktarıldığı üçüncü kişileri bilme, eksik veya yanlış işlenmişse düzeltilmesini, silinmesini veya yok edilmesini isteme, bu işlemlerin aktarıldığı üçüncü kişilere bildirilmesini isteme, münhasıran otomatik sistemlerle analiz edilmesi sonucu aleyhine bir sonuç çıkmasına itiraz etme ve kanuna aykırı işleme nedeniyle zarara uğrarsan zararın giderilmesini talep etme haklarına sahipsin.</p>
 <p>Cihazdaki kayıtlarını uygulama ve cihaz ayarlarından kendin yönetebilirsin. Yayıncıya ulaşan destek yazışmalarıyla ilgili başvurularını <a href="mailto:poliapptr@gmail.com">poliapptr@gmail.com</a> adresine iletebilirsin.</p>
 <h2>8. Değişiklikler</h2>
 <p>Uygulamanın veri işleme biçimi değişirse bu politika güncellenir. Gerekli olduğunda ek bildirim veya onay alınır.</p>
 </main>
-<footer>Poli · <a href="mailto:poliapptr@gmail.com">poliapptr@gmail.com</a> · <a href="https://www.instagram.com/poliapp.tr/">Instagram @poliapp.tr</a></footer>
+
+<footer class="wrap">
+  <b>© Poli</b>
+  <a href="gizlilik.html">Gizlilik Politikası</a>
+  <a href="kosullar.html">Kullanım Koşulları</a>
+  <a href="https://www.instagram.com/poliapp.tr/">Instagram @poliapp.tr</a>
+</footer>
 </body>
 </html>
