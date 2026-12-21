@@ -2,6 +2,7 @@
 Yürürlük tarihi: [YURURLUK_TARIHI]  
 Yayıncı (mağaza geliştirici hesabı): Harun Erkan Altınyüzük  
 Ortak veri sorumluları (eşit yetkili): Harun Erkan Altınyüzük, Kerim Toklu, Furkan Toklu  
+Geliştirici konumu: Adana, Türkiye
 Gizlilik iletişimi: poliapptr@gmail.com  
 Destek: poliapptr@gmail.com — https://marsupilamicoon-max.github.io/poli-site/
 
@@ -19,7 +20,7 @@ Cihazının metin okuma hizmeti (Android'de seçili seslendirme motoru, iOS'ta s
 Kaynak kodu incelemesiyle doğrulanan durum: Poli'de reklam, analitik, çökme raporlama, hesap veya ödeme SDK'sı yoktur. Android sürümü internet izni istemez.
 
 ## 4. Yedekleme ve destek
-İsteğinle dışa aktarılan JSON yedekleri şifrelenmez. Seçtiğin dosya sağlayıcısı bunları cihazda veya kendi bulut hizmetinde saklayabilir. Yedekleri güvenli bir yerde tut ve başkalarıyla paylaşmadan önce kontrol et. Mevcut geri yükleme özelliği kelime ilerlemesi ve favorilerle sınırlıdır. Android ve iOS'un kendi yedekleme ve cihaz aktarım davranışları (ör. Google yedeklemesi, iCloud yedeği) cihazının ayarlarına bağlıdır. iOS'ta yedeği iCloud Drive'a kaydetmeyi seçersen dosya Apple'ın bulut hizmetine yüklenir.
+İsteğinle dışa aktarılan JSON yedekleri şifrelenmez. Seçtiğin dosya sağlayıcısı bunları cihazda veya kendi bulut hizmetinde saklayabilir. Yedekleri güvenli bir yerde tut ve başkalarıyla paylaşmadan önce kontrol et. Yedekten kelime ilerlemesini, favorilerini, notlarını, özel destelerini, gramer ve çalışma kitabı ilerlemeni ve test sonuçlarını geri yükleyebilirsin. Poli Radyo’da kaldığın yer, dinleme süreleri, kaydettiğin bölümler, oynatma hızı, hedef ve seviye de aktarılır. Genel ayarlar ve günlük seri değişmez. Android ve iOS'un kendi yedekleme ve cihaz aktarım davranışları (ör. Google yedeklemesi, iCloud yedeği) cihazının ayarlarına bağlıdır. iOS'ta yedeği iCloud Drive'a kaydetmeyi seçersen dosya Apple'ın bulut hizmetine yüklenir.
 
 Yardım ekranındaki “E-postayla gönder” düğmesi, telefonundaki e-posta uygulamasını yazdığın açıklama, kategori ve uygulama sürümüyle doldurulmuş bir taslakla açar; mesajı sen gönderirsin. Gönderdiğinde e-posta adresin ve mesajın poliapptr@gmail.com adresine Gmail üzerinden ulaşır ve Google tarafından saklanır; Google'ın sunucuları Türkiye dışında bulunabilir. Uygulama mesajı kendisi göndermez; “Raporu kopyala” yalnızca panoya kopyalar. Destek kanalından yayıncıya gönderdiğin bilgi ve iletişim adresi sorununu yanıtlamak ve çözmek için işlenebilir. Parola, kimlik belgesi veya hassas bilgi gönderme.
 

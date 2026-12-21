@@ -1,39 +1,96 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="tr">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Poli – Destek / Support</title>
-<meta name="description" content="Poli kelime uygulaması destek, gizlilik ve kullanım koşulları.">
+<title>Poli – Dünyayı kelimelerle keşfet</title>
+<meta name="description" content="Kelime kartları, sesli hikâyeler ve aralıklı tekrarlarla 5 dilde kendi hızında öğren.">
 <link rel="icon" href="poli.webp">
-<link rel="stylesheet" href="style.css">
+<link rel="alternate" hreflang="tr" href="index.html">
+<link rel="alternate" hreflang="en" href="en.html">
+<link rel="stylesheet" href="poli.css">
+<script src="poli.js" defer></script>
 </head>
 <body>
-<header>
-  <a class="brand" href="index.html"><img src="poli.webp" alt="" width="40" height="40">Poli</a>
-  <nav><a href="index.html" aria-current="page">Destek</a><a href="gizlilik.html">Gizlilik</a><a href="kosullar.html">Koşullar</a></nav>
+<div class="sky">
+
+<header class="top wrap">
+  <a class="logo" href="index.html"><img src="poli.webp" width="50" height="50" alt="">Poli</a>
+  <nav id="nav" aria-label="Ana menü"><a href="#ozellikler">Özellikler</a><a href="#diller">Diller</a><a href="#sss">Sık sorulanlar</a><a href="#destek">Destek</a></nav>
+  <div class="controls">
+    <a class="language" lang="en" hreflang="en" href="en.html"><svg class="i globe" aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.3" ry="9.5"/><path d="M3 12h18"/></svg>English</a>
+    <button class="theme" aria-label="Koyu tema"><svg class="i moon" aria-hidden="true" viewBox="0 0 24 24"><path d="M21 13A9.2 9.2 0 1 1 11 3a7.2 7.2 0 0 0 10 10Z"/></svg><svg class="i sun" aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg></button>
+    <button class="hamburger" aria-label="Menü" aria-expanded="false" aria-controls="nav"><svg class="i menu" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></svg><svg class="i close" aria-hidden="true" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></svg></button>
+  </div>
 </header>
 <main>
-<h1>Poli destek</h1>
-<p>Poli, papağan maskotlu Android ve iOS (iPhone ve iPad) için bir kelime ve dil öğrenme uygulamasıdır. Hesap gerektirmez, internete bağlanmaz; reklam ve uygulama içi satın alma içermez.</p>
-<div class="card">
-<h2>Bize ulaş</h2>
-<p>Sorun bildirmek için uygulamada <b>Ayarlar → Yardım ve geri bildirim</b> ekranındaki “E-postayla gönder” düğmesini kullanabilir ya da doğrudan yazabilirsin:<br>
-<a href="mailto:poliapptr@gmail.com">poliapptr@gmail.com</a></p>
-<p>Instagram: <a href="https://www.instagram.com/poliapp.tr/">@poliapp.tr</a></p>
-<p>Parola, kimlik belgesi veya hassas bilgi gönderme.</p>
-</div>
-<div class="card">
-<h2>Belgeler</h2>
-<p><a href="gizlilik.html">Gizlilik Politikası</a> · <a href="kosullar.html">Kullanım Koşulları</a></p>
-</div>
-<div class="card" lang="en">
-<h2>Support (English)</h2>
-<p>Poli is a vocabulary and language learning app for Android and iOS (iPhone and iPad) with a parrot mascot. It needs no account, does not connect to the internet and has no ads or in-app purchases. Use “Send by e-mail” in the app’s help screen or write to <a href="mailto:poliapptr@gmail.com">poliapptr@gmail.com</a>.</p>
-<p><a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Use</a></p>
-</div>
-<p>Geliştiriciler: Harun Erkan Altınyüzük, Kerim Toklu, Furkan Toklu</p>
+  <section class="hero wrap">
+    <div class="copy">
+      <h1>Dünyayı<br><em>kelimelerle</em><br>keşfet.</h1>
+      <p>Kelime kartları, sesli hikâyeler ve aralıklı tekrarlarla 5 dilde kendi hızında öğren.</p>
+      <div class="actions">
+        <button class="primary" id="try"><svg class="i cards" aria-hidden="true" viewBox="0 0 24 24"><rect x="8" y="5" width="13" height="16" rx="2.5" transform="rotate(10 14.5 13)"/><path d="M5 18 2 5q-.4-2 2-2.4L12 1"/></svg>Hemen dene</button>
+        <a class="secondary" href="#ozellikler"><svg class="i phone" aria-hidden="true" viewBox="0 0 24 24"><rect x="5.5" y="2" width="13" height="20" rx="3"/><path d="M11 18.5h2"/></svg>Uygulamayı keşfet</a>
+      </div>
+      <div class="benefits"><svg class="i offline" aria-hidden="true" viewBox="0 0 24 24"><path d="M2 2l20 20M2 8q1.5-1.5 3.3-2M9 4.6Q16 3 22 8M5 12q2-2 5-2.4m4 0q3 .4 5 2.4M8.5 16q3.5-3 7 0M12 20h.01"/></svg>Çevrimdışı çalışır<span></span><svg class="i shield" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 2 4 5v6q0 7 8 11 8-4 8-11V5z"/><path d="m8 11 3 3 5-5"/></svg>Hesap gerektirmez</div>
+    </div>
+    <div class="scene" aria-hidden="true">
+      <div class="halo"></div>
+      <svg class="trail" viewBox="0 0 600 530" fill="none">
+        <path d="M-8 371C-50 281 107 283 70 343C37 390 -27 270 203 221S571 175 535 113Q514 85 481 107Q442 141 490 143Q547 148 562 70" stroke="currentColor" stroke-width="2.6" stroke-dasharray="7 10" stroke-linecap="round"/>
+        <g transform="translate(508 22) rotate(-11 40 35)"><path fill="#ffb933" d="M0 15 87 0 52 67 33 40Z"/><path fill="#ed8532" d="M33 40 87 0 42 48 31 60Z"/><path fill="#cc5e25" d="m31 60 11-12 5 6Z"/><path fill="#ffd064" d="M0 15 87 0 33 40Z"/></g>
+      </svg>
+      <img class="bird" src="journey.webp" width="1254" height="1254" alt="" fetchpriority="high">
+      <span class="hello" lang="en">Hello!</span><span class="hola" lang="es">¡Hola!</span>
+    </div>
+  </section>
+  <section class="languages" id="diller" aria-label="Kart denemek için dil seç">
+    <div class="wrap"><button data-lang="en"><svg class="flag" aria-hidden="true" viewBox="0 0 60 40"><rect width="60" height="40" fill="#183b88"/><path d="M0 0 60 40M0 40 60 0" stroke="white" stroke-width="8"/><path d="M0 0 60 40M0 40 60 0" stroke="#d82136" stroke-width="3"/><path d="M30 0v40M0 20h60" stroke="white" stroke-width="13"/><path d="M30 0v40M0 20h60" stroke="#d82136" stroke-width="8"/></svg>İngilizce</button><button data-lang="es"><svg class="flag" aria-hidden="true" viewBox="0 0 60 40"><path fill="#c81f30" d="M0 0h60v40H0z"/><path fill="#ffcb26" d="M0 10h60v20H0z"/><path fill="#bc2228" stroke="#d89020" stroke-width="2" d="M12 17h8v7q-4 5-8 0z"/><path stroke="#a41c29" stroke-width="2" d="M13 14h6"/></svg>İspanyolca</button><button data-lang="de"><svg class="flag" aria-hidden="true" viewBox="0 0 60 40"><path d="M0 0h60v40H0z"/><path fill="#e22026" d="M0 13h60v14H0z"/><path fill="#ffcf15" d="M0 27h60v13H0z"/></svg>Almanca</button><button data-lang="ru"><svg class="flag" aria-hidden="true" viewBox="0 0 60 40"><path fill="white" d="M0 0h60v40H0z"/><path fill="#1746a2" d="M0 13h60v14H0z"/><path fill="#e52c37" d="M0 27h60v13H0z"/></svg>Rusça</button><button data-lang="tr"><svg class="flag" aria-hidden="true" viewBox="0 0 60 40"><path fill="#e90021" d="M0 0h60v40H0z"/><circle cx="22" cy="20" r="11" fill="white"/><circle cx="25" cy="20" r="9" fill="#e90021"/><path fill="white" d="m31 20 11-4-7 10V14l7 10z"/></svg>Türkçe</button></div>
+  </section>
+  <section class="features wrap" id="ozellikler">
+    <div class="feature-copy">
+      <h2>Poli ile nasıl öğrenirsin?</h2>
+      <p>Android ve iOS’ta kelimeleri kartlarla çalış, hikâyelerde tekrar duy.</p>
+      <button data-screen="radio" aria-pressed="true">Poli Radyo</button>
+      <button data-screen="reading" aria-pressed="false">Çevirili okuma</button>
+      <p id="radio">Seviyene uygun bir hikâye veya podcast seç. Ara verdiğinde kaldığın yerden dinlemeye devam et.</p>
+      <p id="reading" hidden>Bir cümleyi çevirisiyle karşılaştır. Anlamını merak ettiğin kelimeye dokun ve metne geri dön.</p>
+    </div>
+    <div class="phone-frame">
+      <img data-image="radio" loading="lazy" src="radio.webp" width="706" height="1410" alt="Poli Radyo hikâye listesi">
+      <img data-image="reading" hidden loading="lazy" src="reading.webp" width="706" height="1410" alt="İngilizce hikâye ve Türkçe çeviri">
+    </div>
+  </section>
+  <section class="qa wrap" id="sss">
+    <h2>Sık sorulanlar</h2>
+    <div><details><summary>Poli’yi internetsiz kullanabilir miyim?</summary><p>Evet. Kartlar, hikâyeler ve ses kayıtları uygulamayla birlikte gelir. Telefonunun sesli okuma özelliği, seçtiğin sese göre internet isteyebilir.</p></details><details><summary>Hangi seviyeden başlayabilirim?</summary><p>Kelime kitapları A1’den C2’ye uzanır. Yeni bir dile başlıyorsan A1’i seçebilir, bildiğin bir dilde doğrudan kendi seviyene geçebilirsin.</p></details><details><summary>Üyelik veya ücret gerekiyor mu?</summary><p>Poli’nin bu sürümü ücretsizdir. Hesap açmadan çalışabilirsin. Uygulamada reklam ve uygulama içi satın alma yoktur.</p></details><details><summary>Telefon değiştirirken ilerlememi nasıl taşırım?</summary><p>İlerlemen cihazında saklanır. Telefon değiştirmeden önce ayarlardan bir JSON yedeği dışa aktar. Yeni cihazında yedeği seç ve geri yüklenecek kayıtları kontrol et. Dosya şifrelenmez, güvenli bir yerde sakla.</p></details></div>
+  </section>
+  <section class="contact" id="destek">
+    <h2>Poli destek</h2>
+    <p>Ayarlar bölümünden “Yardım ve geri bildirim” ekranını açıp “E-postayla gönder” seçeneğini kullanabilir veya bize doğrudan yazabilirsin.</p>
+    <a href="mailto:poliapptr@gmail.com">poliapptr@gmail.com</a>
+    <p>Parola, kimlik belgesi veya hassas bilgi gönderme.</p>
+    <small>Geliştiriciler · Harun Erkan Altınyüzük, Kerim Toklu, Furkan Toklu</small>
+  </section>
 </main>
-<footer>Poli · <a href="mailto:poliapptr@gmail.com">poliapptr@gmail.com</a> · <a href="https://www.instagram.com/poliapp.tr/">Instagram @poliapp.tr</a></footer>
+</div>
+
+<footer class="wrap">
+  <b>© Poli</b>
+  <a href="gizlilik.html">Gizlilik Politikası</a>
+  <a href="kosullar.html">Kullanım Koşulları</a>
+  <a href="https://www.instagram.com/poliapp.tr/">Instagram @poliapp.tr</a>
+</footer>
+<dialog aria-labelledby="practice">
+  <div class="dialog-top"><h2 id="practice">Kelime kartları</h2>
+    <form method="dialog"><button aria-label="Kapat"><svg class="i close" aria-hidden="true" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></svg></button></form>
+  </div>
+  <select id="deck" aria-label="Öğrenme dili"></select>
+  <section aria-live="polite">
+    <p id="progress"></p><strong id="word"></strong><p id="example"></p>
+    <div id="answer" hidden><b></b><p></p></div>
+  </section>
+  <button class="primary" id="flip">Anlamı göster</button>
+</dialog>
 </body>
 </html>

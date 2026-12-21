@@ -2,6 +2,7 @@
 Effective date: [EFFECTIVE_DATE]  
 Publisher (store developer account): Harun Erkan Altınyüzük  
 Joint data controllers (equal authority): Harun Erkan Altınyüzük, Kerim Toklu, Furkan Toklu  
+Developer location: Adana, Türkiye
 Privacy contact: poliapptr@gmail.com  
 Support: poliapptr@gmail.com — https://marsupilamicoon-max.github.io/poli-site/
 
@@ -19,7 +20,7 @@ Your device's text-to-speech service (the selected speech engine on Android, sys
 Verified by source-code review: Poli contains no advertising, analytics, crash-reporting, account or payment SDK. The Android version does not request the internet permission.
 
 ## 4. Backups and support
-JSON exports you request are not encrypted. Your chosen document provider may store them locally or in your own cloud account. Keep exports secure and review them before sharing. Current restoration is limited to vocabulary progress and favourites. Android and iOS backup and device transfer (for example Google backup or iCloud Backup) depend on your device settings. On iOS, if you choose to save an export to iCloud Drive, the file is uploaded to Apple's cloud service.
+JSON exports you request are not encrypted. Your chosen document provider may store them locally or in your own cloud account. Keep exports secure and review them before sharing. You can restore vocabulary progress, favourites, notes, personal decks, grammar and workbook progress, and test scores. Poli Radio also restores playback positions, listening time, saved episodes, speed, goals and levels. General settings and streaks stay unchanged. Android and iOS backup and device transfer (for example Google backup or iCloud Backup) depend on your device settings. On iOS, if you choose to save an export to iCloud Drive, the file is uploaded to Apple's cloud service.
 
 The help screen’s “Send by e-mail” button opens your mail app with a draft containing your description, category and app version; you send it yourself. When sent, your e-mail address and message reach poliapptr@gmail.com via Gmail and are stored by Google, whose servers may be located outside Türkiye. The app never sends the message itself; “Copy report” only copies to the clipboard. If you contact the publisher through support, your message and contact details may be processed to respond and resolve the issue. Do not send passwords, identity documents or sensitive details.
 
