@@ -10,6 +10,12 @@ PENDING = {
     "tr": "Bu bölüm hukuki inceleme sonrası tamamlanacaktır.",
     "en": "This section will be completed after legal review.",
 }
+# Künye / imprint shown in every footer.
+PUBLISHER = {
+    "tr": "Yayıncı: Harun Erkan Altınyüzük · Yüreğir / Adana, Türkiye",
+    "en": "Publisher: Harun Erkan Altınyüzük · Yüreğir, Adana, Türkiye",
+}
+
 PAGES = [
     ("privacy-tr.md", "gizlilik.html", "tr", "privacy.html", "English"),
     ("privacy-en.md", "privacy.html", "en", "gizlilik.html", "Türkçe"),
@@ -89,7 +95,7 @@ def page(title, body, lang, active, alt_href, alt_label):
 <h1>{html.escape(title)}</h1>
 {body}
 </main>
-<footer>Poli · <a href="mailto:poliapptr@gmail.com">poliapptr@gmail.com</a> · <a href="https://www.instagram.com/poliapp.tr/">Instagram @poliapp.tr</a></footer>
+<footer>Poli · {PUBLISHER[lang]} · <a href="mailto:poliapptr@gmail.com">poliapptr@gmail.com</a> · <a href="https://www.instagram.com/poliapp.tr/">Instagram @poliapp.tr</a></footer>
 </body>
 </html>
 """

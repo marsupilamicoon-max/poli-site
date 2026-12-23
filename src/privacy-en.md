@@ -1,6 +1,7 @@
 # Poli Privacy Policy
 Effective date: [EFFECTIVE_DATE]  
 Publisher (store developer account): Harun Erkan Altınyüzük  
+Address: Yüreğir, Adana, Türkiye  
 Joint data controllers (equal authority): Harun Erkan Altınyüzük, Kerim Toklu, Furkan Toklu  
 Privacy contact: poliapptr@gmail.com  
 Support: poliapptr@gmail.com — https://marsupilamicoon-max.github.io/poli-site/

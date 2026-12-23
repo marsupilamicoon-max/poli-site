@@ -1,6 +1,7 @@
 # Poli Gizlilik Politikası
 Yürürlük tarihi: [YURURLUK_TARIHI]  
 Yayıncı (mağaza geliştirici hesabı): Harun Erkan Altınyüzük  
+Adres: Yüreğir / Adana, Türkiye  
 Ortak veri sorumluları (eşit yetkili): Harun Erkan Altınyüzük, Kerim Toklu, Furkan Toklu  
 Gizlilik iletişimi: poliapptr@gmail.com  
 Destek: poliapptr@gmail.com — https://marsupilamicoon-max.github.io/poli-site/
