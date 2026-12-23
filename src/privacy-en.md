@@ -16,6 +16,8 @@ Poli does not connect to the internet. All content, including Radio audio, ships
 
 Your device's text-to-speech service (the selected speech engine on Android, system voices on iOS) may use the internet depending on the voice; that is a service of your phone, not of Poli. Instagram, Hugging Face, Tatoeba and Creative Commons links open in your browser only when you tap them, and the linked site's terms then apply.
 
+Microphone and speech recognition (iPhone and iPad only): if you tap "Say it" during card review, Poli asks for microphone and speech recognition access. The word you say is turned into text on your phone by iOS on-device speech recognition and compared with the card. Poli allows on-device recognition only; if it is not available for the language, the feature does not work and no audio is sent online. Audio is not recorded, stored or sent to any server. Granting access is optional, and you can turn it off at any time in Settings > Poli. The Android version does not include this feature.
+
 Verified by source-code review: Poli contains no advertising, analytics, crash-reporting, account or payment SDK. The Android version does not request the internet permission.
 
 ## 4. Backups and support

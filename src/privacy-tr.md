@@ -16,6 +16,8 @@ Poli internete bağlanmaz. Radyo sesleri dahil tüm içerik uygulamanın içinde
 
 Cihazının metin okuma hizmeti (Android'de seçili seslendirme motoru, iOS'ta sistem sesleri) seçilen sese bağlı olarak internete erişebilir; bu, Poli'nin değil telefonunun hizmetidir. Instagram, Hugging Face, Tatoeba ve Creative Commons bağlantıları yalnızca sen dokunursan tarayıcıda açılır; açıldığında ilgili sitenin koşulları geçerlidir.
 
+Mikrofon ve konuşma tanıma (yalnızca iPhone ve iPad): Kart tekrarında "Söyle" düğmesine dokunursan Poli mikrofon ve konuşma tanıma izni ister. Söylediğin kelime iOS'un cihaz üzerinde konuşma tanıma özelliğiyle telefonda yazıya çevrilir ve kartla karşılaştırılır. Poli yalnızca cihaz üzerinde tanımaya izin verir; bu dil için cihazda tanıma yoksa özellik çalışmaz ve ses internete gönderilmez. Ses kaydedilmez, saklanmaz ve hiçbir sunucuya iletilmez. İzin vermek isteğe bağlıdır; Ayarlar > Poli bölümünden istediğin zaman kapatabilirsin. Android sürümünde bu özellik yoktur.
+
 Kaynak kodu incelemesiyle doğrulanan durum: Poli'de reklam, analitik, çökme raporlama, hesap veya ödeme SDK'sı yoktur. Android sürümü internet izni istemez.
 
 ## 4. Yedekleme ve destek
