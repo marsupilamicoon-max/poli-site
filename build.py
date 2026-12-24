@@ -5,7 +5,7 @@ import re
 from pathlib import Path
 
 ROOT = Path(__file__).parent
-UPDATED = {"tr": "19 Aralık 2026", "en": "19 December 2026"}
+UPDATED = {"tr": "24 Aralık 2026", "en": "24 December 2026"}
 PENDING = {
     "tr": "Bu bölüm hukuki inceleme sonrası tamamlanacaktır.",
     "en": "This section will be completed after legal review.",
